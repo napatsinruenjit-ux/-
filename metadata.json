@@ -1,0 +1,6 @@
+{
+  "name": "WardShift — ระบบส่งเวรพยาบาล",
+  "description": "ระบบบริหารจัดการและส่งเวรผู้ป่วยในโรงพยาบาลด้วยมาตรฐาน SBAR พร้อมติดตามสัญญาณชีพ งานค้างส่งเวร และลงนามรับ-ส่งเวรประจำกะ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
